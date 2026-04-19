@@ -8,19 +8,49 @@ The core promise:
 
 ## What is in this MVP
 
-- A daily AI rep
-- Prompt template interaction
-- XP, streak, and time-saved stats
-- Cohort leaderboard concept
-- Real-life win log
+- Next.js app structure
+- Searchable prompt library
+- Interactive prompt exercises
+- AI coach chatbot with light dad humor
+- Backend-ready API routes for OpenAI and Supabase
 - Mobile-first design
 
 ## Run locally
 
-Open `index.html` in a browser.
+Install dependencies:
 
-No build step is required.
+```bash
+npm install
+```
+
+Create a local environment file:
+
+```bash
+cp .env.example .env.local
+```
+
+Add your keys to `.env.local`, then run:
+
+```bash
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
 
 ## Deploy
 
-This can deploy as a static site on Vercel, Netlify, or GitHub Pages.
+Deploy on Vercel and add the same environment variables:
+
+```text
+OPENAI_API_KEY
+OPENAI_MODEL
+NEXT_PUBLIC_SUPABASE_URL
+NEXT_PUBLIC_SUPABASE_ANON_KEY
+SUPABASE_SERVICE_ROLE_KEY
+```
+
+The static `index.html` prototype is still present as an older fallback, but the main app now runs through Next.js.
