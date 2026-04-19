@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Reps</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar" aria-label="App status">
+        <div>
+          <p class="eyebrow">AI Reps</p>
+          <h1>One useful thing, before pickup.</h1>
+        </div>
+        <div class="streak-pill" aria-label="Current streak">
+          <span>7</span>
+          day streak
+        </div>
+      </section>
+
+      <section class="mission-panel" aria-labelledby="today-title">
+        <div class="mission-copy">
+          <p class="kicker">Today's 10-minute rep</p>
+          <h2 id="today-title">The School Email Triage</h2>
+          <p>
+            Turn a messy school thread into actions, deadlines, and one reply
+            that sounds like you, only calmer.
+          </p>
+          <div class="mission-actions">
+            <button class="primary-button" id="startRep">Start rep</button>
+            <button class="ghost-button" id="lowEnergy">Low-energy mode</button>
+          </div>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80"
+          alt="Parent working at a laptop with a notebook and coffee"
+        />
+      </section>
+
+      <section class="dashboard-grid" aria-label="Training dashboard">
+        <article class="stat-card">
+          <span class="stat-value">340</span>
+          <span class="stat-label">XP this week</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-value">2.5h</span>
+          <span class="stat-label">time saved</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-value">84%</span>
+          <span class="stat-label">cohort active</span>
+        </article>
+      </section>
+
+      <section class="lesson-flow" aria-labelledby="lesson-flow-title">
+        <div class="section-heading">
+          <p class="kicker">Rep format</p>
+          <h2 id="lesson-flow-title">No theory unless it fixes the day.</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step is-active" data-step="1">
+            <span>1</span>
+            <h3>Scenario</h3>
+            <p>You have five school messages and four minutes before a call.</p>
+          </article>
+          <article class="step" data-step="2">
+            <span>2</span>
+            <h3>Prompt</h3>
+            <p>Use a tested template to summarize, prioritize, and draft.</p>
+          </article>
+          <article class="step" data-step="3">
+            <span>3</span>
+            <h3>Win</h3>
+            <p>Log the reply, checklist, or plan you can actually use today.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="workout" aria-labelledby="prompt-title">
+        <div>
+          <p class="kicker">Prompt template</p>
+          <h2 id="prompt-title">Copy, paste, move on.</h2>
+        </div>
+        <div class="prompt-box" id="promptBox">
+          Act as my practical assistant. Summarize the messages below into:
+          1. What needs action
+          2. What can wait
+          3. Any deadlines
+          4. Suggested replies
+          5. A 3-item priority list
+
+          Keep it concise, warm, and parent-friendly.
+        </div>
+        <button class="primary-button" id="copyPrompt">Copy prompt</button>
+      </section>
+
+      <section class="cohort-board" aria-labelledby="cohort-title">
+        <div class="section-heading">
+          <p class="kicker">After Bedtime AI Club</p>
+          <h2 id="cohort-title">Cohort pressure, but cute.</h2>
+        </div>
+
+        <div class="leaderboard">
+          <article class="leader">
+            <span class="rank">1</span>
+            <div>
+              <h3>Maya</h3>
+              <p>School Email Black Belt</p>
+            </div>
+            <strong>920 XP</strong>
+          </article>
+          <article class="leader">
+            <span class="rank">2</span>
+            <div>
+              <h3>Jonah</h3>
+              <p>Calendar Chaos Club</p>
+            </div>
+            <strong>875 XP</strong>
+          </article>
+          <article class="leader current-user">
+            <span class="rank">3</span>
+            <div>
+              <h3>You</h3>
+              <p>Pickup Line Finisher</p>
+            </div>
+            <strong>840 XP</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="win-log" aria-labelledby="win-title">
+        <div>
+          <p class="kicker">Real-life win</p>
+          <h2 id="win-title">What did AI help you finish?</h2>
+        </div>
+        <form id="winForm">
+          <label for="winInput">Log today's useful output</label>
+          <textarea
+            id="winInput"
+            rows="4"
+            placeholder="Example: I turned the class email thread into a three-item checklist and sent the reply."
+          ></textarea>
+          <button class="primary-button" type="submit">Log win</button>
+        </form>
+        <p class="confirmation" id="confirmation" role="status"></p>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
